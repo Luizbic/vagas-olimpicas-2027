@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-11T05:02:12.486131+00:00",
+  "ultima_atualizacao": "2026-12-12T04:52:51.200298+00:00",
   "universidades": [
     {
       "universidade": "USP (FUVEST)",
@@ -9,7 +9,7 @@
       "termo_identificado": null,
       "edital_url": null,
       "inscricao_url": null,
-      "ultima_verificacao": "2026-12-11T05:02:12.486131+00:00",
+      "ultima_verificacao": "2026-12-12T04:52:51.200298+00:00",
       "erro": "Falha ao acessar a página: HTTPSConnectionPool(host='www.fuvest.br', port=443): Max retries exceeded with url: /olimpiadas/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)')))",
       "novidade_nova": false
     },
@@ -21,7 +21,7 @@
       "termo_identificado": "vagas olímpicas 2027 vagas remanescentes 2027 provão paulista 2027 profis vagas para estrangeiros 2027",
       "edital_url": "https://www.comvest.unicamp.br/wp-content/uploads/2025/10/Edital-Vagas-Olimpicas-2026.pdf",
       "inscricao_url": "https://www.comvest.unicamp.br/abertas-as-inscricoes-para-a-modalidade-vagas-olimpicas-2027-inscreva-se-ate-08-de-janeiro/",
-      "ultima_verificacao": "2026-12-11T05:02:12.486131+00:00",
+      "ultima_verificacao": "2026-12-12T04:52:51.200298+00:00",
       "novidade_nova": false
     },
     {
@@ -32,7 +32,7 @@
       "termo_identificado": null,
       "edital_url": null,
       "inscricao_url": null,
-      "ultima_verificacao": "2026-12-11T05:02:12.486131+00:00",
+      "ultima_verificacao": "2026-12-12T04:52:51.200298+00:00",
       "novidade_nova": false
     },
     {
@@ -43,7 +43,7 @@
       "termo_identificado": null,
       "edital_url": null,
       "inscricao_url": null,
-      "ultima_verificacao": "2026-12-11T05:02:12.486131+00:00",
+      "ultima_verificacao": "2026-12-12T04:52:51.200298+00:00",
       "erro": "Falha ao acessar a página: 403 Client Error: Forbidden for url: https://www.vunesp.com.br/",
       "novidade_nova": false
     }
